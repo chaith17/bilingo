@@ -1,0 +1,6 @@
+{
+  "name": "Bilingo",
+  "description": "Bills that speak your language. Read Indian utility and telecom bills, catch hidden charges and billing errors, hear plain-language explanations in English, Hindi, Telugu, and Tamil, draft complaints, and detect payment scams.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
