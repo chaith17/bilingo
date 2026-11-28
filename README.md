@@ -6,7 +6,6 @@ and Tamil (text and voice), compares it with last month, drafts a complaint and 
 where to send it. A Scam Shield checks "pay now or lose power" messages.
 
 **Live app:** https://bilingor.ai.studio
-**Demo video:** <YouTube link>
 Built for Gemini 4 Sprints – Bangalore Edition (Open Innovation / AI for India).
 
 ## How it works
